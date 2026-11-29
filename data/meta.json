@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-28T11:40:25.561Z",
+  "collectedAt": "2026-11-29T11:51:40.501Z",
   "repos": [
     "angular/angular",
     "angular/components",
@@ -12,8 +12,8 @@
   "partial": false,
   "since": null,
   "activity": true,
-  "contributors": 61487,
-  "profiles": 46869,
+  "contributors": 61486,
+  "profiles": 46872,
   "team": 30,
   "pulls": 80027,
   "commits": 83256,
@@ -23,9 +23,9 @@
   "landedByPrClose": 19236,
   "landedPullRequests": 53114,
   "issues": 66490,
-  "comments": 591936,
-  "reviewComments": 147830,
-  "activityPages": 8873,
+  "comments": 591999,
+  "reviewComments": 147840,
+  "activityPages": 8874,
   "discussions": 43,
   "discussionComments": 5353,
   "advisories": 47
