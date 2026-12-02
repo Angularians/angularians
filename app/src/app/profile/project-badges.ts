@@ -106,6 +106,9 @@ export const PROJECT_BADGES: readonly ProjectBadge[] = [
     { githubId: 17877290, username: 'markostanimirovic', name: 'Marko Stanimirović', role: 'maintainer' },
     { githubId: 5721205, username: 'rainerhahnekamp', name: 'Rainer Hahnekamp', role: 'maintainer' },
   ] },
+  { name: 'ng-point', badge: 'Source sleuth', tone: 'ng-point', href: 'https://abiramcodes.github.io/ng-point', logo: '/credits/ng-point.svg', does: 'Alt+Click an element for an LLM-ready context block', people: [
+    { githubId: 131433061, username: 'abiramcodes', name: 'Abiram', role: 'creator' },
+  ] },
 ]
 
 export const BUILT_ON = PROJECT_BADGES.filter(project => project.builtOn)

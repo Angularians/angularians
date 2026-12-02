@@ -39,6 +39,7 @@ export const TAG_COLORS: Record<BadgeTone, TagColors> = {
   'angular-youtuber': { pill: '#FF0000', text: '#FF6B6B' },
   'ngrx': { pill: '#AA1BB6', text: '#D66BE8' },
   'ng-news': { pill: '#F0105C', text: '#FF6B96' },
+  'ng-point': { pill: '#FF2E82', text: '#FF2E82' },
   'lang-az': same('#00B5E2'),
   'lang-es': { pill: '#C60B1E', text: '#D64F5D' },
   'lang-uz': same('#0099B5'),

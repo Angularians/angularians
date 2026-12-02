@@ -73,7 +73,7 @@
 }
 
 /* The projects: on dark, a lighter text and a stronger ring (ngx-builders sets its own) */
-.dark :is(.tone-analog, .tone-ng-icons, .tone-ngxtension, .tone-pangular, .tone-slide-ng, .tone-ng-native, .tone-ng-primitives, .tone-ng-baguette, .tone-angular-devs-france, .tone-openng, .tone-ng-poland, .tone-ng-asia, .tone-ng-tunisia, .tone-angular-space, .tone-angular-wroclaw, .tone-angular-youtuber, .tone-ngrx, .tone-ng-news) {
+.dark :is(.tone-analog, .tone-ng-icons, .tone-ngxtension, .tone-pangular, .tone-slide-ng, .tone-ng-native, .tone-ng-primitives, .tone-ng-baguette, .tone-angular-devs-france, .tone-openng, .tone-ng-poland, .tone-ng-asia, .tone-ng-tunisia, .tone-angular-space, .tone-angular-wroclaw, .tone-angular-youtuber, .tone-ngrx, .tone-ng-news, .tone-ng-point) {
   --pill-ring: color-mix(in oklab, var(--pill) 40%, transparent);
 }
 
@@ -227,6 +227,14 @@
 }
 .dark .tone-ng-news {
   --pill-text: #FF6B96;
+}
+
+.tone-ng-point {
+  --pill: #FF2E82;
+  --pill-text: #DE2871;
+}
+.dark .tone-ng-point {
+  --pill-text: #FF2E82;
 }
 
 /* The translations: each in its flag's colour, its text 4.5:1 on the tint in both themes */
