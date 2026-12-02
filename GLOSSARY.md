@@ -156,5 +156,5 @@ An Angularian's own page: their stats in every period, packages and badges.
 _Avoid_: user page, account
 
 **Collection**:
-One nightly gathering of every contribution from GitHub, which replaces the board's data.
+One weekly gathering of every contribution from GitHub, which replaces the board's data.
 _Avoid_: sync, crawl, scrape, import

@@ -2,7 +2,7 @@
 
 Short orientation for anyone, human or automated tool, who changes this repository. Details are in [CONTRIBUTING.md](CONTRIBUTING.md) and `docs/`; the domain's words are in [GLOSSARY.md](GLOSSARY.md).
 
-Angularians ranks everyone who has contributed to the Angular repositories: a collector writes `data/` every night, and an Analog site serves it.
+Angularians ranks everyone who has contributed to the Angular repositories: a collector writes `data/` every Monday, and an Analog site serves it.
 
 ## Map
 
@@ -19,7 +19,7 @@ Angularians ranks everyone who has contributed to the Angular repositories: a co
 | `app/scripts/logo` | the mark (`build.py`) and the README wordmark (`wordmark.py`), built from their construction |
 | `app/public` | the favicon, the Norse font (`fonts/`) |
 | `data/` | written by the collector; never edit by hand, except to remove a bot from a run |
-| `.github/workflows/collect.yml` | the nightly collection, one job per repository |
+| `.github/workflows/collect.yml` | the weekly collection (Mondays), one job per repository |
 | `.github/labels.json` | the issue labels; `.github/workflows/labels.yml` applies them on main |
 | `docs/` | architecture, scoring, research (`docs/research/`) |
 | `GLOSSARY.md` | the domain's words (Angularian, landed pull request, period, recognition…): name types, pages and docs with them |
@@ -71,7 +71,7 @@ pnpm build        # the site, as Netlify builds it
 - Server rendering: code that needs `window`, `document`, storage or observers runs only in the browser
   (`isPlatformBrowser`, `afterNextRender`, `@defer`).
 - Accessibility: every control has a name, icons are `aria-hidden`, and nothing relies on colour alone.
-- Branches are `feat/…`, `fix/…`, `docs/…` or `chore/…`, cut from `development`, with their pull request against it; one change per branch. `main` is the live site: it gets `development` in releases, and the nightly data commits.
+- Branches are `feat/…`, `fix/…`, `docs/…` or `chore/…`, cut from `development`, with their pull request against it; one change per branch. `main` is the live site: it gets `development` in releases, and the weekly data commits.
 
 Adding a custom badge, a recognition, a translator or a bot: follow its skill in `.agents/skills/` (the table in [CONTRIBUTING.md](CONTRIBUTING.md#adding-things)). Before committing a site change: `check-a-site-change`. A repository or a score change is the maintainer's: their recipes are `add-a-repository` and `change-the-score`.
 

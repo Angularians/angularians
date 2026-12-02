@@ -75,7 +75,7 @@ export default defineConfig(() => ({
           { baseName: 'site-images', dir: fileURLToPath(new URL('./public', import.meta.url)), pattern: '{logo.svg,credits/**,flags/**}' },
         ],
         routeRules: {
-          // Pages change with the data, once a night with a new deploy (which clears the CDN): browsers revalidate,
+          // Pages change with the data, once a week with a new deploy (which clears the CDN): browsers revalidate,
           // the CDN keeps a page a day (each render is a function call, and Netlify's are limited) and may serve a stale one for another while it refreshes it.
           // 400s and 404s too: they only change with the data. The API routes set their own, longer browser cache.
           // Netlify-Vary: a copy per parameter the routes read, or the CDN can answer with another URL's response (the wrong

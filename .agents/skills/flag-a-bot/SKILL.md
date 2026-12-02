@@ -5,7 +5,7 @@ description: Take a bot account off the Angularians board by adding it to KNOWN_
 
 # Flag a bot
 
-An account leaves the board when `isBotAccount` in `shared/src/bots.ts` matches it: the collector skips it, and the next nightly run writes a board without it.
+An account leaves the board when `isBotAccount` in `shared/src/bots.ts` matches it: the collector skips it, and the next weekly run writes a board without it.
 
 ## 1. Prove it is a bot
 
@@ -18,7 +18,7 @@ A person with "bot" in their username is a person. Done when you can quote the e
 
 ## 2. Check whether it is already caught
 
-Read `isBotAccount`. If it already matches the login, the board drops it on the next nightly run: report that and stop here, with no pull request.
+Read `isBotAccount`. If it already matches the login, the board drops it on the next weekly run: report that and stop here, with no pull request.
 
 ## 3. Add it
 
