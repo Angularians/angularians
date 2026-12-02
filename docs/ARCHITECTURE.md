@@ -5,17 +5,17 @@ A pnpm workspace of three packages and the data they share.
 | Folder | |
 | --- | --- |
 | [`shared/`](../shared) | Types, scoring, PR type rules, periods, countries, the repositories on the board. Used by both others. |
-| [`collector/`](../collector) | Collects landed PRs, issues, discussions, comments, review comments, security advisories, the Angular team and GitHub profiles, writes `data/`. Runs nightly in GitHub Actions. |
+| [`collector/`](../collector) | Collects landed PRs, issues, discussions, comments, review comments, security advisories, the Angular team and GitHub profiles, writes `data/`. Runs every Monday in GitHub Actions. |
 | [`app/`](../app) | The site: [Analog](https://analogjs.org) (Angular 22, server-rendered), [spartan/ui](https://www.spartan.ng), Tailwind 4. |
 | [`data/`](../data) | The collector's output: `contributors*.json`, `profiles.json`, `packages.json`, `calendar.json`, `team.json`, `renames.json`, `meta.json`. Committed. |
 
 ## Data
 
-Every night `.github/workflows/collect.yml` collects each repository in a job of its own, in parallel, and a last job merges them
+Every Monday `.github/workflows/collect.yml` collects each repository in a job of its own, in parallel, and a last job merges them
 into `data/` and commits it; that commit deploys the site. Details: [collector/README.md](../collector/README.md).
 
 Changes land on `development` and reach `main`, the live site, in releases; `main` is merged back into `development` after
-each, so it has the nightly data. Netlify's build minutes are limited: `ignore` in `netlify.toml` skips a build when only
+each, so it has the weekly data. Netlify's build minutes are limited: `ignore` in `netlify.toml` skips a build when only
 docs, Markdown, agent skills or GitHub config changed. Netlify builds no deploy previews: `.github/workflows/ci.yml` runs the tests, the
 types and the build on every pull request and every push to `development`.
 

@@ -2,8 +2,8 @@ name: collect
 
 on:
   schedule:
-    # Nightly, off the hour (runs at :00 are often delayed).
-    - cron: '17 3 * * *'
+    # Weekly on Mondays, off the hour (runs at :00 are often delayed).
+    - cron: '17 3 * * 1'
   workflow_dispatch:
     inputs:
       since:

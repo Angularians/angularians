@@ -20,4 +20,4 @@ Only repositories of the `angular` organization join the board, and only after t
 
 - **Branch:** `feat/repo-<name>`.
 - **Title:** `feat(shared): count <owner/name>`, with no trailer lines.
-- **Body:** link the agreed issue ("Fixes #123") and say that the next nightly run collects its full history.
+- **Body:** link the agreed issue ("Fixes #123") and say that the next weekly run (Mondays) collects its full history.

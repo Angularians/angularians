@@ -10,8 +10,8 @@ import { untilNextCollection } from './next-collection'
 /** The time to the next collection is said again every minute. */
 const REFRESH_MS = 60_000
 
-/** The longest time the clock can say (one for every minute of a day), to size its place. */
-const LONGEST_TIME = Array.from({ length: 24 * 60 }, (_, minute) => untilNextCollection(new Date(Date.UTC(2000, 0, 1, 0, minute))))
+/** The longest time the clock can say (one for every minute of a week, from Monday 3 January 2000), to size its place. */
+const LONGEST_TIME = Array.from({ length: 7 * 24 * 60 }, (_, minute) => untilNextCollection(new Date(Date.UTC(2000, 0, 3, 0, minute))))
   .reduce((longest, time) => (time.length > longest.length ? time : longest))
 
 /** The time depends on the visitor's clock and pages are cached: the server and the first paint draw a skeleton in the label's place. */
@@ -34,7 +34,7 @@ export class NextUpdate {
   protected readonly longestTime = LONGEST_TIME
   protected readonly hint = computed(() => {
     const collected = this.collectedAt()
-    return `Updated nightly from 03:17 UTC.${collected ? ` Data from ${formatDate(collected)}.` : ''}`
+    return `Updated every Monday from 03:17 UTC.${collected ? ` Data from ${formatDate(collected)}.` : ''}`
   })
 
   constructor() {

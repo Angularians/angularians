@@ -5,7 +5,7 @@ description: Give a translator of angular.dev the translator badge and its point
 
 # Add a translator
 
-The translator badge ("Türkçe translator") and a translation's points (20 for its lead, 10 for a helper, see `docs/SCORING.md`) come from `TRANSLATIONS` in `shared/src/translations.ts`: one entry per community translation of angular.dev, with who translated it. The points reach the board with the next nightly collection.
+The translator badge ("Türkçe translator") and a translation's points (20 for its lead, 10 for a helper, see `docs/SCORING.md`) come from `TRANSLATIONS` in `shared/src/translations.ts`: one entry per community translation of angular.dev, with who translated it. The points reach the board with the next weekly collection (Mondays).
 
 ## 1. Confirm it
 

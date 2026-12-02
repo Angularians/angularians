@@ -39,4 +39,4 @@ body:
       options:
         - label: I searched the existing issues.
           required: true
-        - label: For the data, I know it updates once a night.
+        - label: For the data, I know it updates once a week, on Mondays.

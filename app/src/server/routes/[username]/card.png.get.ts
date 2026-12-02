@@ -11,7 +11,7 @@ import { contributorsData } from '../../data/store'
 
 /**
  * `GET /:username/card.png?period=2025&flag=TR&avatar=off&username=off`: the Angularian card, for GitHub profile READMEs and the profile's link
- * preview. The URL never changes; the numbers do, every night.
+ * preview. The URL never changes; the numbers do, every Monday.
  */
 export default defineEventHandler(async (event) => {
   const username = v.safeParse(UsernameSchema, getRouterParam(event, 'username', { decode: true }))
@@ -25,6 +25,6 @@ export default defineEventHandler(async (event) => {
   const { badges, identity } = parseCardOptions(getQuery(event))
   const [avatar, flagSrc, fonts, tags] = await Promise.all([identity.avatar ? avatarData(profile.githubId) : null, code ? flagData(code) : null, cardFonts(), cardBadgeTags(profile, badges)])
   const png = await renderCard(cardTree(profile, period, avatar, code && flagSrc ? { src: flagSrc, name: countryName(code) } : null, tags, identity), fonts)
-  // A day in shared caches (GitHub's image proxy too): each night's deploy clears the CDN.
+  // A day in shared caches (GitHub's image proxy too): each data deploy clears the CDN.
   return sendPng(event, png)
 })

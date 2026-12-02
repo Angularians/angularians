@@ -7,7 +7,7 @@ import { currentToken, hasToken } from './auth.ts'
 const API = 'https://api.github.com'
 const USER_AGENT = 'angularians-collector'
 const MAX_ATTEMPTS = 6
-/** A rate-limit wait longer than this fails the run instead: the next nightly run starts over. */
+/** A rate-limit wait longer than this fails the run instead: the next weekly run starts over. */
 const MAX_WAIT_MS = 65 * 60 * 1000
 /** GraphQL answers a rate limit with 200 and a `RATE_LIMITED` error: wait 1, 2, 4, 8, 16 minutes and ask again. */
 const GRAPHQL_RATE_LIMIT_RETRIES = 5

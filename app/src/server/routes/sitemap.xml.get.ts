@@ -9,7 +9,7 @@ const MAX_URLS = 50_000
 /**
  * `GET /sitemap.xml`: the pages search engines should know about. The home page, each country's board and the
  * profile of everyone with a merged pull request; the other profiles are reached through the board's links.
- * The data changes once a night, so every URL is dated with the last collection.
+ * The data changes once a week, so every URL is dated with the last collection.
  */
 export default defineEventHandler((event) => {
   const data = contributorsData()

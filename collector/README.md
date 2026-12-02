@@ -7,7 +7,7 @@ Based on [nuxt/nuxters](https://github.com/nuxt/nuxters) (MIT, Copyright (c) 202
 
 ## What counts
 
-Every night it re-collects everything, like nuxt/nuxters: no cache, every score recomputed.
+Every Monday it re-collects everything, like nuxt/nuxters: no cache, every score recomputed.
 
 A PR has landed if GitHub marks it merged, **or** a commit on the default branch has a `PR Close #N` line for it.
 Angular's merge tool pushes the commits itself and closes the PR, so GitHub shows most PRs from
@@ -21,7 +21,7 @@ repositories. Scoring rules are in
 ## Run it
 
 To refresh just advisory credits in an existing full snapshot, run
-`pnpm --filter @angularians/collector refresh-advisories`. It reads the same GitHub sources as the nightly collector,
+`pnpm --filter @angularians/collector refresh-advisories`. It reads the same GitHub sources as the weekly collector,
 replaces old advisory counts for everyone, retaining role and severity together, and keeps other activity and the snapshot date unchanged. Repeating it
 does not duplicate credits. `meta.json` records the separate `advisoriesCollectedAt` date.
 
@@ -100,4 +100,4 @@ and the team and profiles (from GitHub, or fakes in tests); `writeData` writes t
 
 The run prints `Possible bots:`. Add real bots to `KNOWN_BOT_ACCOUNTS` in `shared/src/bots.ts`.
 
-`.github/workflows/collect.yml` runs it nightly and commits `data/`.
+`.github/workflows/collect.yml` runs it every Monday and commits `data/`.

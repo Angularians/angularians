@@ -2,7 +2,7 @@ import { createError, getQuery, setResponseHeader, type H3Event } from 'h3'
 import * as v from 'valibot'
 
 /**
- * The data changes once a night, with a new deploy: browsers keep a response 5 minutes,
+ * The data changes once a week, with a new deploy: browsers keep a response 5 minutes,
  * shared caches a day, and may serve a stale one for another while they refresh it.
  */
 export function cacheJson(event: H3Event): void {
